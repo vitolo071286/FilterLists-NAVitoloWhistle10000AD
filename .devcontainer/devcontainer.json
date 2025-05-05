@@ -1,0 +1,6 @@
+{
+  "image": "https://github.com/vitolo071286/FilterLists-NAVitoloWhistle10000AD.git",
+  "mcr.microsoft.com/devcontainers/universal:2",
+  ".github/workflows/binary_to_matrix.yml" ,
+  "features": {}
+}
